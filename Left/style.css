@@ -1,0 +1,31 @@
+body {
+  background-color: #ffe4b5;
+  font-family: Arial, sans-serif;
+}
+fieldset {
+  border: 2px solid #333;
+  border-radius: 8px;
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: #fff8ee;
+}
+legend {
+  font-size: 25px;
+  font-weight: bold;
+  padding: 0 10px;
+}
+li {
+  padding: 10px 0;
+  border-bottom: 1px solid #ccc;
+}
+
+a {
+  text-decoration: none;
+  font-size: 20px;
+  color: #333;
+  transition: color 0.3s;
+}
+a:hover {
+  color: #0d00ff;
+}

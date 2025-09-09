@@ -1,0 +1,24 @@
+body {
+  background-color: #e0ffff;
+  font-family: Arial, sans-serif;
+}
+
+fieldset {
+  border: 2px solid #333;
+  border-radius: 8px;
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: #fff8ee;
+}
+legend {
+  font-size: 25px;
+  font-weight: bold;
+  padding: 0 10px;
+}
+ol {
+  margin: 10px 0 0 20px;
+}
+li {
+  margin-bottom: 8px;
+}
