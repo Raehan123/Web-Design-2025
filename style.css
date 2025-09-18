@@ -1,0 +1,81 @@
+/* Reset default */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: green;
+}
+
+/* Parent Section */
+section {
+  display: grid;
+  grid-template-areas:
+    "header header header"
+    "nav nav nav"
+    "left main right"
+    "footer footer footer";
+  grid-template-columns: 1fr 2fr 1fr;  /* kiri: 1fr, tengah: 2fr, kanan: 1fr */
+  grid-template-rows: auto auto 1fr auto;
+  gap: 10px;
+  padding: 10px;
+  min-height: 100vh;
+}
+
+/* Layout Components */
+.header {
+  grid-area: header;
+  text-align: center;
+  padding: 20px;
+  border: 2px solid gray;
+}
+
+.navigation-menu {
+  grid-area: nav;
+  text-align: center;
+  padding: 15px;
+  border: 2px solid gray;
+}
+
+.left-content {
+  grid-area: left;
+  display: flex;            
+  justify-content: center;    
+  align-items: center;       
+  text-align: center;   
+  text-align: center;
+  padding: 20px;
+  border: 2px solid gray;
+}
+
+.main-content {
+  grid-area: main;
+  display: flex;  
+  flex-direction: column;          
+  justify-content: center;    
+  align-items: center;       
+  text-align: center;        
+  padding: 20px;
+  border: 2px solid gray;
+}
+
+.right-content {
+  grid-area: right;
+  display: flex;            
+  justify-content: center;    
+  align-items: center;       
+  text-align: center;   
+  text-align: center;
+  padding: 20px;
+  border: 2px solid gray;
+}
+
+.footer {
+  grid-area: footer;
+  text-align: center;
+  padding: 15px;
+  border: 2px solid gray;
+}
