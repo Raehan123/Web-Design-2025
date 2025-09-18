@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Layout RWD Bootstrap</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+
+      .carousel-item img {
+        height: 300px;
+        width: 100%;
+        object-fit: cover;
+        object-position: center;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img
+              src="./Assets/batik1.jpg"
+              class="d-block w-100"
+              alt="Banner 1"
+            />
+          </div>
+          <div class="carousel-item">
+            <img
+              src="./Assets/batik2.jpg"
+              class="d-block w-100"
+              alt="Banner 2"
+            />
+          </div>
+          <div class="carousel-item">
+            <img
+              src="./Assets/batik3.jpg"
+              class="d-block w-100"
+              alt="Banner 3"
+            />
+          </div>
+        </div>
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#carouselExample"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#carouselExample"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+    </header>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-secondary">
+      <div class="container">
+        <div class="d-flex">
+          <a class="navbar-brand" href="#"
+            ><img
+              src="./Assets/nfa-removebg-preview.png"
+              alt=""
+              width="50"
+              height="50"
+          /></a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a
+                  class="nav-link"
+                  href="./Home/index.html"
+                  target="mainContent"
+                  >Home</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link"
+                  href="./MyStudy/index.html"
+                  target="mainContent"
+                  >MyStudy</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link"
+                  href="./Gallery/index.html"
+                  target="mainContent"
+                  >Gallery</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link"
+                  href="./DataTables/index.html"
+                  target="mainContent"
+                  >Datatable</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <button class="btn btn-primary">Login</button>
+      </div>
+    </nav>
+
+    <div class="container-fluid my-4">
+      <div class="row align-items-stretch">
+        <!-- ASIDE -->
+        <aside class="col-md-4 mb-3 d-flex flex-column">
+          <h5 class="mb-3 text-center">External Links</h5>
+          <ul class="list-group flex-grow-1">
+            <li class="list-group-item d-flex align-items-center gap-2">
+              <img
+                src="./Assets/nfa-removebg-preview.png"
+                alt="NF Academy Logo"
+                width="30"
+              />
+              <a
+                href="https://nfacademy.id"
+                target="_blank"
+                class="text-decoration-none"
+                >NF Academy</a
+              >
+            </li>
+            <li class="list-group-item d-flex align-items-center gap-2">
+              <img
+                src="./Assets/nf-removebg-preview.png"
+                alt="Nurul Fikri Logo"
+                width="40"
+              />
+              <a
+                href="https://nurulfikri.ac.id"
+                target="_blank"
+                class="text-decoration-none"
+                >Nurul Fikri</a
+              >
+            </li>
+            <li class="list-group-item d-flex align-items-center gap-2">
+              <img src="./Assets/nfa-removebg-preview.png" alt="" width="30" />
+              <a
+                href="https://sinufia.nfacademy.id/"
+                target="_blank"
+                class="text-decoration-none"
+                >Sinufia</a
+              >
+            </li>
+            <li class="list-group-item d-flex align-items-center gap-2">
+              <img src="./Assets/bootstrap.png" alt="" width="40" />
+              <a
+                href="https://getbootstrap.com"
+                target="_blank"
+                class="text-decoration-none"
+                >Bootstrap</a
+              >
+            </li>
+            <li class="list-group-item d-flex align-items-center gap-2">
+              <img src="./Assets/github.jpg" alt="" width="30" />
+              <a
+                href="https://github.com/Raehan123"
+                target="_blank"
+                class="text-decoration-none"
+                >GitHub</a
+              >
+            </li>
+          </ul>
+        </aside>
+
+        <!-- MAIN -->
+        <main class="col-md-8 d-flex">
+          <iframe
+            name="mainContent"
+            class="w-100 border rounded flex-grow-1"
+            style="height: 100%; min-height: 500px"
+            srcdoc="
+          <h2 style='text-align:center; font-family:sans-serif;'>Selamat Datang!</h2>
+          <p style='text-align:center; font-family:sans-serif;'>
+            Ini adalah area <b>iframe</b> untuk menampilkan konten.
+          </p>
+          <p style='text-align:center; font-family:sans-serif;'>
+            Klik menu di atas untuk membuka halaman lain di sini.
+          </p>
+        "
+          ></iframe>
+        </main>
+      </div>
+    </div>
+
+    <footer class="bg-dark text-light text-center p-3">
+      <p class="mb-1">© 2025 Dibuat oleh Raehan</p>
+      <div class="d-flex justify-content-center gap-3">
+        <a
+          href="https://github.com/Raehan123"
+          target="_blank"
+          class="text-light text-decoration-none"
+        >
+          <i class="fa-brands fa-github"></i> GitHub
+        </a>
+        <a
+          href="https://instagram.com/rryyhhnnn_"
+          target="_blank"
+          class="text-light text-decoration-none"
+        >
+          <i class="fa-brands fa-instagram"></i> Instagram
+        </a>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script
+      src="https://kit.fontawesome.com/138e30ea05.js"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
